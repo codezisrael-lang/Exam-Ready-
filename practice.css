@@ -1,0 +1,99 @@
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background-color: #F1F5F9;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2563EB;
+  position: relative;
+  margin: 0px;
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 10px;
+  gap: 3px;
+}
+
+.logo {
+  color: #F1F5F9;
+  font-size: 20px;
+  margin: 0;
+}
+
+span {
+  font-size: 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 5px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 12px;
+}
+
+h2 {
+  color: #2563EB;
+}
+
+p {
+  color: #2563EB;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #334155;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.form-group select {
+  width: 100%;
+  padding: 12px;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+#start-quiz {
+  width: 100%;
+  padding: 14px;
+  background-color: #2563EB;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.contact {
+  background-color: #2563EB;
+  color: #F1F5F9;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 7px;
+  font-size: 15px;
+}
+
+footer {
+  background-color: #2563EB;
+  margin: 1px;
+  margin-top: 5px;
+  padding: 2px;
+  border-radius: 9px;
+  border: 2px solid;
+  
+  .F {
+    position: relative;
+    left: 20px;
+  }
